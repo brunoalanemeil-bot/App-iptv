@@ -1,0 +1,6 @@
+{
+  "name": "Vision IPTV",
+  "description": "A modern IPTV player for M3U playlists with category browsing and smooth HLS streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
